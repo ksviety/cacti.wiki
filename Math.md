@@ -13,11 +13,24 @@ Number(20)
 ### Sum
 **type** `Numeric`
 
-Is a sum of two `Numeric` objects passed in the constructor
+Is sum of two `Numeric` objects passed in the constructor
 
 Example:
 ```kotlin
 Sum(
+    Number(20),
+    Number(10)
+)
+```
+
+### Difference
+**type** `Numeric`
+
+Is difference of two `Numeric` objects passed in the constructor
+
+Example:
+```kotlin
+Difference(
     Number(20),
     Number(10)
 )
