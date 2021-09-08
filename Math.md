@@ -1,5 +1,3 @@
-# Math
-
 ## Number
 **Implements** `Numeric`
 
